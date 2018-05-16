@@ -7,7 +7,7 @@ The Interactive Extension *actually opens* a live session of OpticStudio when yo
 ### The Standalone Application
 The Standalone Application *does not open* a live session of OpticStudio when you run your MATLAB code. Instead, the optical analyses available in Zemax are accessed independently from the GUI yet still run on your lens file. This improves performance and is the ideal way to programmatically interact with Zemax.   
 
-## Writing Your own Analysis and The ZOS-API
+## Writing Your own Analysis and the ZOS-API
 Zemax uses a custom API known as the ZOS-API.NET. You will be using this API to call methods, run analyses, and get object attributes for the surfaces in your lens file. While we refrain from providing step-by-step instructions on setting up a MATLAB file that utilizes the API and interfaces with Zemax, we have listed a collection of informative articles and video tutorials from the Zemax Knowledgebase that should help you get started with this.
 
 *Two vital resources for successfully implementing the ZOS-API in your code are the API documentation and the Intellisense feature.* 
