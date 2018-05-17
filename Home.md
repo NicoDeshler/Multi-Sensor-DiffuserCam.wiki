@@ -6,4 +6,5 @@ Here you will find some instructional material and demos that are intended to su
 - Programmatic Interfacing with Zemax
 - Analysis Demo
 - Setting Up Multi-Sensor Configurations in you lens file
+- Running cross-correlations with multi-sensor setups
 
