@@ -2,7 +2,7 @@
 Here we will be using the Standalone interface with Zemax OpticStudio to conduct a Physical Optics Propogation analysis on a simple DiffuserCam setup. The demo DiffuserCam utilizes only a single sensor.  You can start by downloading the AnalysisDemo.zip folder.
 
 ## Workflow in the Standalone Application 
-Once the script connects successfully to Zemax all your future programming will likely take place below the comment that says *Boilerplate Code Begins Below*. Here is where all the analysis routines and management functions appear. Each major function in the provided MATLAB code performs one of three tasks: Connect to Zemax, File and Error Handling, and Running Analyses.
+Once the script connects successfully to Zemax all your future programming will likely take place below the comment that says *Boilerplate Code Begins Below*. Here is where all the analysis routines and management functions appear. Each major function in the provided MATLAB code performs one of three tasks: 
 
 *Connect to Zemax:*
 - `MATLABStandaloneApplication()`
