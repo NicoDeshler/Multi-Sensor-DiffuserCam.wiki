@@ -2,9 +2,9 @@
 Here we will be using the Standalone interface with Zemax OpticStudio to conduct a Physical Optics Propogation analysis on a simple DiffuserCam setup. The provided Optic Studio lens file, *Basic DiffuserCam*, utilizes only a single sensor.  Start by downloading and extracting the AnalysisDemo.zip file.
 
 ## Workflow in the Standalone Application 
-In practice, all your programming will likely take place below the comment *Boilerplate Code Begins Below*. Here is where the analysis routines and management functions appear. Try running the code to ensure a successful connection with Zemax can be established. If it errors, find use the tail directory path *Files\Zemax OpticStudio\ZOSAPI\Libraries* in which you'll find the *ZOSAPI_NetHelper.dll*. Copy the complete path in your system onto line 33 of the MATLAB script. 
+Try running the code to ensure a successful connection with Zemax can be established. If it errors, find use the tail directory path *Files\Zemax OpticStudio\ZOSAPI\Libraries* in which you'll find the *ZOSAPI_NetHelper.dll*. Copy the complete path in your system onto line 33 of the MATLAB script. 
 
-Each major function in the provided MATLAB code performs one of three tasks: 
+In practice, all your programming will likely take place below the comment *Boilerplate Code Begins Below*. Here is where the analysis routines and management functions appear. Each major function in the provided MATLAB code performs one of three tasks: 
 
 *Connect to Zemax:*
 - `MATLABStandaloneApplication()`
@@ -21,8 +21,7 @@ Each major function in the provided MATLAB code performs one of three tasks:
 All pertinent parameters can be abstractly adjusted in the body of the `BeginApplication()` function. These parameters include the specific analyses that run, which lens file to use, and where to save the results. To change which analyses to run, simply add or remove the desired analysis variable in the `toRun` array. To specify a lens on which to conduct analyses, set the `lensFile` variable equal to your lens file pathname. The same goes for the save folder.
 
 ### Adjusting Analysis Parameters
-All of the analyses available in OpticStudio as well as their respective attributes can be found in the ZOS-API documentation.
-
+All of the analyses available in OpticStudio as well as their respective attributes can be found in the ZOS-API documentation. You can use this in tandem with the Intellisense feature to build your analysis routine functions as described below. 
 
 ### Creating a New Analysis Routine
 To generate your own analysis routine, it is recommended that you package the OpticStudio analysis you will be using in a separate function (see how the `PhysicalOpticsProp()` function contains the ZOS-API commands for). Packaging your analysis in this retains the following benefits: 
