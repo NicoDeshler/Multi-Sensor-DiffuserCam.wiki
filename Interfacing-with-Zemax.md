@@ -29,4 +29,4 @@ You can find the API documentation by navigating through the following tabs in a
 
 
 ## Logistical Note
-Zemax imposes a two session limit on the number of active sessions that can be running at one time. Both the Interactive and Standalone connections with Zemax are considered active session. If you encounter `License Check Error!` when running either connection, it is because two sessions of Zemax are currently running. Thus, you must close one of the sessions before running your MATLAB code.
+Zemax imposes a two session limit on the number of active instances of the program that can be running at one time. Both the Interactive and Standalone connections are considered active instances. If you encounter `License Check Error!` when running either connection, it is because two sessions of Zemax are currently running. Thus, you must close one of the sessions before running your MATLAB code.
