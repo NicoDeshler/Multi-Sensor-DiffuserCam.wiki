@@ -31,7 +31,7 @@ To generate your own analysis routine, it is recommended that you package the Op
 - Provides greater flexibility overall for your analysis.  
 - Preserves the clarity of your code.
 
-In this implementation, each analysis routine  in two variables: TheApplication and TheLDE
+In this implementation, each analysis routine takes in two variables: TheAnalyses and TheLDE. These objects are necessary for instantiating specific analyses and modifying lens surfaces, respectively. 
 
 
 Once you create your analysis function, add a function handle (example: `@myNewFunc()`) to the list of functions defined in the overhead, `BeginApplication()` function. You will then   
