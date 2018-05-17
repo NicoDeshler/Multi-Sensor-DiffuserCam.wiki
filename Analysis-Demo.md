@@ -34,10 +34,10 @@ All of the analyses available in OpticStudio as well as their respective attribu
 ### Creating a New Analysis Routine
 To generate your own analysis routine, it is recommended that you package the OpticStudio analysis you will be using in a separate function (see the `PhysicalOpticsProp()` function as an example of how the ZOSAPI appears). Packaging your analysis in this way yields the following benefits: 
 
-- Allows you to adjust the surface positions in different ways for each analysis.
-- Allows you to run only the analyses you want rather than all of them at once.
-- Provides greater flexibility overall for your analysis.  
-- Preserves the clarity of your code.
+- Allows you to adjust the surface positions in different ways for each analysis
+- Allows you to run only the analyses you want rather than all of them at once
+- Provides greater flexibility overall for your analysis 
+- Preserves the clarity of your code
 
 In this implementation, each analysis routine takes in two variables: TheAnalyses and TheLDE. These objects are necessary for instantiating specific analysis defined in the ZOS API and modifying lens surfaces. Moreover, each analysis routine yields two outputs: the results from the analysis and the desired filename for the analysis type. In this way, each analysis routine packages data along with properly formatted metadata.
 
