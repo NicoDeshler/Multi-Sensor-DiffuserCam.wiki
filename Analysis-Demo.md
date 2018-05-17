@@ -24,7 +24,7 @@ All pertinent parameters can be abstractly adjusted in the body of the `BeginApp
 All of the analyses available in OpticStudio as well as their respective attributes can be found in the ZOS-API documentation. You can use this in tandem with the Intellisense feature to build your analysis routine functions as described below. 
 
 ### Creating a New Analysis Routine
-To generate your own analysis routine, it is recommended that you package the OpticStudio analysis you will be using in a separate function (see how the `PhysicalOpticsProp()` function contains the ZOS-API commands for). Packaging your analysis in this retains the following benefits: 
+To generate your own analysis routine, it is recommended that you package the OpticStudio analysis you will be using in a separate function (see the `PhysicalOpticsProp()` function as an example of how the ZOSAPI appears). Packaging your analysis in this retains the following benefits: 
 
 - Allows you to adjust the optical components independently for different analyses.
 - Allows you to run only the analyses you want rather than all of them at once. 
