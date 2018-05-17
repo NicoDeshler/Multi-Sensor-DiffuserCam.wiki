@@ -1,5 +1,5 @@
 ## Running an Analysis in the Standalone Application
-Here we will be using the Standalone interface with Zemax OpticStudio to conduct a Physical Optics Propogation analysis on a simple DiffuserCam setup. The provided Optic Studio lens file, *Basic DiffuserCam*, utilizes only a single sensor.  
+Here we will be using the Standalone interface with Zemax OpticStudio to conduct a Physical Optics Propagation analysis wherein a point source is translating axially towards the diffuser. The provided OpticStudio lens file, *Basic DiffuserCam*, contains only a single sensor.  
 
 ### Step-by-Step Instructions
 1. Start by downloading and extracting the AnalysisDemo.zip file.
@@ -39,11 +39,7 @@ To generate your own analysis routine, it is recommended that you package the Op
 - Provides greater flexibility overall for your analysis 
 - Preserves the clarity of your code
 
-In this implementation, each analysis routine takes in two variables: TheAnalyses and TheLDE. These objects are necessary for instantiating specific analysis defined in the ZOS API and modifying lens surfaces. Moreover, each analysis routine yields two outputs: the results from the analysis and the desired filename for the analysis type. In this way, each analysis routine packages data along with properly formatted metadata.
+In this implementation, each analysis routine takes in two variables: TheAnalyses and TheLDE. These objects are necessary for instantiating specific analyses defined in the ZOS API and modifying lens surfaces. Moreover, each analysis routine yields two outputs: the results from the analysis and the desired filename for the analysis type. In this way, each analysis routine packages data along with properly formatted metadata.
 
-
-
-
-
-Once you create your analysis function, add a function handle (example: `@myNewFunc()`) to the list of functions defined in the overhead, `BeginApplication()` function. You will then   
+Once you create your analysis routine, add a function handle (example: `@myNewFunc()`) to the list of handles defined in the overhead function, `BeginApplication()`.   
 
