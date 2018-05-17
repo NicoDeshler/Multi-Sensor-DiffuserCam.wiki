@@ -5,6 +5,5 @@ Here you will find some instructional material and demos that are intended to su
 ### Provided Documentation:
 - Programmatic Interfacing with Zemax
 - Analysis Demo
-- Writing and Running an Analysis
 - Setting Up Multi-Sensor Configurations in you lens file
 
