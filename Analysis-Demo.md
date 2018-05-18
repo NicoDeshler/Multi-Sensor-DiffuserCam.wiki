@@ -1,8 +1,7 @@
 ## Running an Analysis in the Standalone Application
 Here we will be using the Standalone interface with Zemax OpticStudio to approximate the caustic plane of our diffuser. To do this, we will conduct a Physical Optics Propagation analysis wherein the image plane translates axially towards the diffuser starting from *Z-START* and ending at *Z-END*. The provided OpticStudio lens file, *Basic DiffuserCam*, contains only a single sensor.  
 
-**(Optional)**
-
+**(Optional)**:
 To learn more about adjusting Gaussian Beam parameters for the POP analysis visit [this page](http://customers.zemax.com/os/resources/learn/knowledgebase/using-physical-optics-propagation-(pop),-part-1) on the Zemax Knowledgebase.
 
 
