@@ -1,10 +1,10 @@
 ## Running an Analysis in the Standalone Application
-Here we will be using the Standalone interface with Zemax OpticStudio to conduct a Physical Optics Propagation analysis wherein a point source is translating axially towards the diffuser. The provided OpticStudio lens file, *Basic DiffuserCam*, contains only a single sensor.  
+Here we will be using the Standalone interface with Zemax OpticStudio to approximate the caustic plane of our diffuser. To do this, we will conduct a Physical Optics Propagation analysis wherein the image plane translates axially towards the diffuser starting from *Z-START* and ending at *Z-END*. The provided OpticStudio lens file, *Basic DiffuserCam*, contains only a single sensor.  
 
 ### Step-by-Step Instructions
-1. Start by downloading and extracting the AnalysisDemo.zip file.
+1. Start by downloading and extracting the AnalysisDemo.zip file. Then follow the instructions on _CREATING A DIFFUSER LENS IN ZEMAX_ 
 
-2. Try running the code to ensure a successful connection with Zemax can be established. If it errors, find use the tail directory path *Files\Zemax OpticStudio\ZOSAPI\Libraries* in which you'll find the *ZOSAPI_NetHelper.dll*. Copy the complete path in your system onto line 33 of the MATLAB script. 
+2. Try running the *MATLABStandalone.m* file in MATLAB to ensure the program succcessfully connects with Zemax. If it errors.
 
 3. If the program did not error, you should see figures appear in MATLAB depicting caustic pattern formation as the the image plane translates axially relative to the diffuser. 
 
