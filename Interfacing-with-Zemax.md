@@ -28,5 +28,5 @@ You can find the API documentation by navigating through the following tabs in a
 - [Setting Up a Standalone Application in MATLAB](http://customers.zemax.com/zmx/webinars/opticstudio-recordings/matlab-zos-api-net)
 
 
-## Logistical Note
+## NOTE: Zemax Session Limits
 Zemax imposes a two session limit on the number of active instances of the program that can be running at one time. Both the Interactive and Standalone connections are considered active instances. If you encounter `License Check Error!` when running either connection, it is because two sessions of Zemax are currently running. Thus, you must close one of the sessions before running your MATLAB code.
