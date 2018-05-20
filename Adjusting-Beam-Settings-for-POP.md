@@ -6,7 +6,7 @@
 - Set angle to 89 degrees (Zemax will not accept 90)
 - Set beam size to 1x10^-6 (which for all intents and purposes is a point source since the beam size is nanometer)
 - Disregard X-Y width for the time being (will be adjusted in Matlab code until the )
-![POP Settings Screen Shot](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings%20Screen%20Shot.png)
+![https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings.png](POP Settings - UI Screenshot)
 
 
 ![POP Settings - .CFG Vars](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings%20-%20.CFG%20Variables.png)
