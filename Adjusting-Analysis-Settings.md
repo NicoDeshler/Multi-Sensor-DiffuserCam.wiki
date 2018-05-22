@@ -1,9 +1,12 @@
 # Analysis Settings
+
 Settings for every analysis in Zemax should be first adjusted *and saved* through the OpticStudio UI after opening your lens file. The reason for modifying settings in this order is two-fold: 
 
-1. There are a greater variety of adjustable settings available through the UI than are accessible through the Standlalone application
+1. In the UI you are able to check how your settings affect the output image before implementing the analysis in the Standalone Application
 
-2. You can check how your settings affect the output image in the UI before implementing the analysis in the Standalone application
+2. There are more settings available through the UI than are accessible through the Standlalone application so configuring all possible settings prior to running the Standalone Application can achieved by adjusting the first in the UI  
+
+Zemax stores all analysis settings in a configuration file (.CFG file type) that is linked to you lens file. Thus, clicking *save* after adjusting your settings in the UI effectively modifies the configuration file
 
 Below you will find three examples analyses that one might perform to retrieve PSFs (caustic patterns in the case of a diffuser) using ray optic models, wave optic models, and a combination of the two. These examples are designed to walk you through configuring the settings for each analysis in the UI and the Standalone Application:
  
