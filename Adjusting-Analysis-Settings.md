@@ -1,5 +1,5 @@
 # Analysis Settings
-The settings for every analysis in Zemax should be first adjusted *and saved* through the OpticStudio UI after opening your lens file. The reason for this is two-fold: 
+Settings for every analysis in Zemax should be first adjusted *and saved* through the OpticStudio UI after opening your lens file. The reason for modifying settings in this order is two-fold: 
 
 1. There are a greater variety of adjustable settings available through the UI than are accessible through the Standlalone application
 
