@@ -12,6 +12,8 @@ Below you will find three examples analyses that one might perform to retrieve P
  
 # Ray Optics Analysis: Geometric Image
 
+This analysis performs a standard ray trace through the optical system. The output figure indicates where the rays were incident on the image plane.
+
 # Wave Optics Analysis: Huygen's PSF 
 
 # Ray/Wave Optics Analysis: Physical Optics Propagation
