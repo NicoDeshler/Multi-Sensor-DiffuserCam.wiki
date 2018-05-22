@@ -10,7 +10,11 @@ Zemax stores all analysis settings in a unique configuration file (.CFG file typ
 
 Below you will find three examples analyses that one might perform to retrieve PSFs (caustic patterns in the case of a diffuser) using ray optic models, wave optic models, and a combination of the two. These examples are designed to walk you through configuring the settings for each analysis in both the UI and the Standalone Application:
  
-Physical Optics Propagation
+# Ray Optics Analysis: Geometric Image
+
+# Wave Optics Analysis: Huygen's PSF 
+
+# Ray/Wave Optics Analysis: Physical Optics Propagation
 
 [POP Settings](http://customers.zemax.com/os/resources/learn/knowledgebase/using-physical-optics-propagation-(pop),-part-2)
 
