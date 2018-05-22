@@ -5,8 +5,9 @@ The settings for every analysis in Zemax should be first adjusted *and saved* th
 
 2. You can check how your settings affect the output image in the UI before implementing the analysis in the Standalone application
 
-
+Below you will find three examples analyses that one might perform to retrieve PSFs (caustic patterns in the case of a diffuser) using ray optic models, wave optic models, and a combination of the two. These examples are designed to walk you through configuring the settings for each analysis in the UI and the Standalone Application:
  
+Physical Optics Propagation
 
 [POP Settings](http://customers.zemax.com/os/resources/learn/knowledgebase/using-physical-optics-propagation-(pop),-part-2)
 
