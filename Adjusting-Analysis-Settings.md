@@ -18,6 +18,8 @@ This analysis performs a standard ray trace through the optical system. The outp
 - Set field size to 0
 - Change image file to circle.IMA
 
+
+
 # Wave Optics Analysis: Huygen's PSF 
 
 # Ray/Wave Optics Analysis: Physical Optics Propagation
@@ -36,3 +38,9 @@ This analysis performs a standard ray trace through the optical system. The outp
 
 **POP Settings - .CFG Variables**
 ![POP Settings - .CFG Vars](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings%20-%20.CFG%20Variables.png)
+
+
+
+# Modifying Analyses in Standalone Application
+
+![ModifySettings() ZOSAPI method](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/ModifySettings.png)
