@@ -24,7 +24,7 @@ After opening the analysis settings...
 ![Geometric Image Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/GEOM%20Analysis%20-%20UI%20Settings.png)
 
 **GEOM Settings - .CFG Variables**
-[GEOM Settings- .CFG Variables](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/GEOM%20-%20.CFG%20Vars.png)
+![GEOM Settings- .CFG Variables](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/GEOM%20-%20.CFG%20Vars.png)
 
 # Ray/Wave Optics: Physical Optics Propogation
 
