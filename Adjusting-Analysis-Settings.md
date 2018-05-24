@@ -11,7 +11,7 @@ Zemax stores all analysis settings in a unique configuration file (.CFG file typ
 
 Below you will find two example analyses that one might perform to retrieve PSFs (caustic patterns in the case of a diffuser). These examples are designed to walk you through configuring the settings for an analysis in both the UI and the Standalone Application:
  
-# Ray Optics Analysis: Geometric Image
+# Ray Optics: Geometric Image
 
 This analysis performs a standard ray trace through the optical system. The figure rendered in the UI indicates where  a set of analysis rays were incident on the image plane.
 
@@ -23,7 +23,7 @@ After opening the analysis settings...
 
 ![Geometric Image Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/Geometric%20Image%20Analysis%20-%20UI%20Settings.png)
 
-# Ray/Wave Optics Analysis: Physical Optics Propogation
+# Ray/Wave Optics: Physical Optics Propogation
 
 
 
