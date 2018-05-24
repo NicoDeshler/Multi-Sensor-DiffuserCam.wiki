@@ -15,6 +15,7 @@ Below you will find three examples analyses that one might perform to retrieve P
 This analysis performs a standard ray trace through the optical system. The output figure indicates where the object rays were incident on the image plane.
 
 ### Configuring a Point Source
+After opening the analysis settings...
 - Set field size to 0
 - Change image file to circle.IMA
 
