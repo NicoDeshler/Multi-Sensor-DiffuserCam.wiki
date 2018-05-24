@@ -20,10 +20,10 @@ After opening the analysis settings...
 - Set field size to 0
 - Change image file to circle.IMA
 
+
+![Geometric Image Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/Geometric%20Image%20Analysis%20-%20UI%20Settings.png)
+
 # Ray/Wave Optics Analysis: Physical Optics Propogation
-
-
-
 
 
 
@@ -35,7 +35,7 @@ After opening the analysis settings...
 
 
 **POP Settings - UI Screenshot**
-![POP Settings - UI Screenshot](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings.png)
+![POP Analysis - Configuring Settings UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings.png)
 
 **POP Settings - .CFG Variables**
 ![POP Settings - .CFG Vars](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings%20-%20.CFG%20Variables.png)
