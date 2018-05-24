@@ -38,7 +38,7 @@ After opening the analysis settings...
 
 
 **POP Analysis - Configuring Settings in UI**
-![POP Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings.png)
+![POP Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Analysis%20-%20UI%20Settings.png)
 
 **POP Settings - .CFG Variables**
 ![POP Settings - .CFG Vars](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20-%20.CFG%20Vars.png)
