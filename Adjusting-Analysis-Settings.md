@@ -1,10 +1,11 @@
 # Analysis Settings
 
-Settings for every analysis in Zemax should be adjusted and saved through the OpticStudio UI *before* adjusting them in the code for the Standalone Application. The reason for adjusting settings in this order is two-fold: 
+Settings for every analysis in Zemax should be adjusted and saved through the OpticStudio UI *before* adjusting them in the code for the Standalone Application. There are two reasons for adjusting the settings in this order: 
 
-1. In the UI you are able to check how your settings affect the output image before implementing the analysis in the Standalone Application
+1. In the UI you are able to check how your settings affect the output image before implementing the analysis in the Standalone Application. Thus, changing them first in the UI serves as a way to sanity-check your results.
 
-2. There are more settings available through the UI than are accessible through the Standlalone application so configuring all possible settings prior to running the Standalone Application can achieved by adjusting the first in the UI  
+2. There are more settings available through the UI than are accessible through the Standlalone application so configuring all possible settings prior to running the Standalone Application can achieved by adjusting first making adjustments in the UI. 
+
 
 Zemax stores all analysis settings in a unique configuration file (.CFG file type) that is linked to your lens file. This is why your analysis settings always reappear the same way you left them reopening a lens file. Clicking *save* after adjusting settings in the UI effectively modifies the configuration file attributed to that lens file. Thus, to adjust analysis settings through the Standalone Application we will be directly modifying the configuration file. 
 
