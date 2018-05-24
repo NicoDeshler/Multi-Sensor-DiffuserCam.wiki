@@ -5,5 +5,6 @@ Here you will find some instructional material and demos that are intended to su
 ### Provided Documentation:
 1. Programmatic Interfacing with Zemax
 2. Writing and Running Multi-Sensor Analyses
+3. Adjusting Analysis Settings
 3. Analysis Demo
 
