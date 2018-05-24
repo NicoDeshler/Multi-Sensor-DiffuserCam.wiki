@@ -21,7 +21,10 @@ After opening the analysis settings...
 - Change image file to circle.IMA
 
 **Geometric Image Analysis - Configuring Settings in UI**
-![Geometric Image Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/Geometric%20Image%20Analysis%20-%20UI%20Settings.png)
+![Geometric Image Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/GEOM%20Analysis%20-%20UI%20Settings.png)
+
+**GEOM Settings - .CFG Variables**
+[GEOM Settings- .CFG Variables](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/GEOM%20-%20.CFG%20Vars.png)
 
 # Ray/Wave Optics: Physical Optics Propogation
 
@@ -38,7 +41,7 @@ After opening the analysis settings...
 ![POP Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings.png)
 
 **POP Settings - .CFG Variables**
-![POP Settings - .CFG Vars](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20Settings%20-%20.CFG%20Variables.png)
+![POP Settings - .CFG Vars](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/POP%20-%20.CFG%20Vars.png)
 
 [Zemax Knowledgebase - POP Settings 3 Part Guide](http://customers.zemax.com/os/resources/learn/knowledgebase/using-physical-optics-propagation-(pop),-part-2)
 
