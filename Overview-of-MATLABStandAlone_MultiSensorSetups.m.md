@@ -7,4 +7,5 @@ To model multi-sensor DiffuserCam designs, our implementation of OpticStudio doe
 
 An alternative (yet more complex) implementation would be to create numerous apertures in the Standalone application and re-position each one individually before running an analysis. This would reduce the number of runs for a single analysis down Depending on the settings of your analysis and the time it takes to complete, this method may be favorable.
 
-**NOTE:** For those of you interested in using generating multi-sensor configurations in NS mode, I would advise against it. The analyses take much longer to run and retrieving detector data is not as straightforward as with sequential analyses. Mixed mode has less analytical functionality than both NS and Sequential mode, so this option is also unadvised. 
+**NOTE:** Generating multi-sensor configurations in NS mode is not advised. The analyses take much longer to run and retrieving detector data is not as straightforward as with sequential analyses. In addition, Mixed mode has less analytical functionality than both NS and Sequential mode due to the inability to run Detector View analyses on sequential rays. 
+
