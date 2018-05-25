@@ -1,5 +1,7 @@
-## Running an Analysis in the Standalone Application
-Here we will be using the Standalone interface with Zemax OpticStudio to approximate the caustic plane of our diffuser. To do this, we will conduct a Physical Optics Propagation analysis wherein the image plane translates axially towards the diffuser starting from *Z-START* and ending at *Z-END*. The provided OpticStudio lens file, *Basic DiffuserCam*, contains only a single sensor.  
+## Running Analyses in the Standalone Application
+Here we will be using the Standalone interface with Zemax OpticStudio to compile a z-stack of caustic patterns formed by a point source approaching the diffuser axially. The analysis we will be running to observe the caustic patterns is the Physical Optics Propagation. We will be loading in the *Basic DiffuserCam* lens file which contains only a single sensor.  
+
+
 
 **(Optional)**:
 To learn more about adjusting Gaussian Beam parameters for the POP analysis visit [this page](http://customers.zemax.com/os/resources/learn/knowledgebase/using-physical-optics-propagation-(pop),-part-1) on the Zemax Knowledgebase.
@@ -16,7 +18,7 @@ To learn more about adjusting Gaussian Beam parameters for the POP analysis visi
 
 
 ## Workflow in the Standalone Application 
-In practice, all your programming will likely take place below the comment *Boilerplate Code Begins Below*. Here is where the analysis routines and management functions appear. Each major function in the provided MATLAB code performs one of three tasks: 
+In practice, all your programming will likely take place below the comment: *Boilerplate Code*. Here is where the analysis routines and management functions appear. Each major function in the provided MATLAB code performs one of three tasks: 
 
 *Connect to Zemax:*
 - `MATLABStandaloneApplication()`
@@ -30,7 +32,7 @@ In practice, all your programming will likely take place below the comment *Boil
 - `SpotDiagram()`
 
 ### Adjusting Overhead Parameters
-All pertinent parameters can be abstractly adjusted in the body of the `BeginApplication()` function. These parameters include the specific analyses that run, which lens file to use, and where to save the results. To change which analyses to run, simply add or remove the desired analysis variable in the `toRun` array. To specify a lens on which to conduct analyses, set the `lensFile` variable equal to your lens file pathname. The same goes for the save folder.
+All pertinent parameters can be abstractly adjusted in the body of the `BeginApplication()` function. The adjustable parameters are defined below:the specific analyses to be run, the lens file to use, and where to save the results. To change which analyses to run, simply add or remove the desired analysis variable in the `toRun` array. To specify a lens on which to conduct analyses, set the `lensFile` variable equal to your lens file pathname. The same goes for the save folder.
 
 ### Adjusting Analysis Parameters
 All of the analyses available in OpticStudio as well as their respective attributes can be found in the ZOS-API documentation. You can use this in tandem with the Intellisense feature to build your analysis routine functions as described below. 
