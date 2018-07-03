@@ -5,7 +5,7 @@ To model multi-sensor DiffuserCam designs, our implementation of OpticStudio doe
 
 2. In this implementation, the total number of times a single analysis runs is equal to the number of sensors in the Array configuration multiplied by the number of positions the modeled point source traverses. The data collection procedure is as follows. 
 
-An alternative (yet more complex) implementation would be to create numerous apertures in the Standalone application and re-position each one individually before running an analysis. This would reduce the number of runs for a single analysis down Depending on the settings of your analysis and the time it takes to complete, this method may be favorable.
+An alternative and simpler implementation enables users to explore 2D sensor configurations (i.e. all sensors located in one depth plane). Rather than move the aperture representative of the sensor at each iteration of the program, one can simply collect a measurement and delete the points that would never have been registered to begin with in the MatLab matrix that contains the output of the Zemax analysis. 
 
 **NOTE:** Generating multi-sensor configurations in NS mode is not advised. The analyses take much longer to run and retrieving detector data is not as straightforward as with sequential analyses. In addition, Mixed mode has less analytical functionality than both NS and Sequential mode due to the inability to run Detector View analyses on sequential rays. 
 
