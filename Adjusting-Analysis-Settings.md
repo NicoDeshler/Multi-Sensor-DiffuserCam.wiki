@@ -19,6 +19,7 @@ This analysis performs a standard ray trace through the optical system. The figu
 After opening the analysis settings...
 - Set field size to 0
 - Change image file to circle.IMA
+- Set reference to 'vertex'
 
 **Geometric Image Analysis - Configuring Settings in UI**
 ![Geometric Image Analysis - Configuring Settings in UI](https://github.com/NicoDeshler/Multi-Sensor-DiffuserCam/blob/master/Images/GEOM%20Analysis%20-%20UI%20Settings.png)
