@@ -46,14 +46,4 @@ To generate your own analysis routine, it is recommended that you package the Op
 
 In this implementation, each analysis routine takes in two variables: TheAnalyses and TheLDE. These objects are necessary for instantiating specific analyses defined in the ZOS API and modifying lens surfaces. Moreover, each analysis routine yields two outputs: the results from the analysis and the desired filename for the analysis type. In this way, each analysis routine packages data along with properly formatted metadata.
 
-Once you create your analysis routine, add a function handle such as `@myNewFunc()`, to the list of handles defined in the overhead function, `BeginApplication()`.
-
-
-## Making a Diffuser Surface
-- .DAT files
-- .GRD files
-- reduce 'period' variable to increase bump density
-- increase 'dz' variable to increase bump size
-
-
-
+Once you create your analysis routine, add a function handle (e.g. `@myNewFunc()`), to the list of handles defined in the overhead function, `BeginApplication()`.
