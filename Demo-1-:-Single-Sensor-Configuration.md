@@ -10,7 +10,7 @@ To learn more about adjusting Gaussian Beam parameters for the POP analysis visi
 ### Step-by-Step Instructions
 1. Start by downloading and extracting the AnalysisDemo.zip file. Then follow the instructions on _CREATING A DIFFUSER LENS IN ZEMAX_ 
 
-2. Try running the *MATLABStandalone.m* file in MATLAB to ensure the program succcessfully connects with Zemax. If it errors.
+2. Try running the *MATLABStandalone.m* file in MATLAB to ensure the program succcessfully connects with Zemax. If it errors check the file paths set in the preceding function calls. Additionally, ensure no other instances of Zemax are running on your system.
 
 3. If the program did not error, you should see figures appear in MATLAB depicting caustic pattern formation as the the image plane translates axially relative to the diffuser. 
 
